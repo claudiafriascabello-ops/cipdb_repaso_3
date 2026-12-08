@@ -1,0 +1,21 @@
+---
+title: "resumen_tablas.Rmd"
+author: "Claudia Frías Cabello"
+date: "2026-12-08"
+output: 
+  github_document:
+    html_preview: FALSE
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Bloque 1: Tablas descriptivas.
+
+```{r tabla, include=TRUE}
+
+knitr::kable(head(airquality, 8), align = "c", caption = "Primeras observaciones")
+
+```
+
