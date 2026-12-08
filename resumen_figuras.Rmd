@@ -1,0 +1,27 @@
+---
+title: "resumen_figuras.Rmd"
+author: "Claudia Frías Cabello"
+date: "2026-12-08"
+output: 
+  github_document:
+    html_preview: FALSE
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Bloque 2: Visualización gráfica.
+
+```{r raficos, include=TRUE}
+
+library(ggplot2)
+
+
+airquality |> 
+  ggplot(aes(x = Temp))+
+  geom_histogram()+
+  labs(title = "Distribución de la temperatura")
+
+```
+
