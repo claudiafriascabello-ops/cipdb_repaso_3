@@ -1,3 +1,10 @@
+
+[Tabla](resumen_tablas.md)
+
+[Figuras](resumen_figuras.md)
+
+
+
 Copyright 2026 Claudia Frías Cabello
 
    Licensed under the Apache License, Version 2.0 (the "License");
